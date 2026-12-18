@@ -75,9 +75,9 @@ public class LLConfigScreen extends Screen
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a)
+	public void extractRenderState(GuiGraphicsExtractor graphics)
 	{
-		super.extractRenderState(graphics, mouseX, mouseY, a);
+		super.extractRenderState(graphics);
 
 		var cx = this.width / 2;
 

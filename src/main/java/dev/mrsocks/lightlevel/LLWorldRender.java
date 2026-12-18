@@ -1,7 +1,7 @@
 package dev.mrsocks.lightlevel;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderContext;
+import net.fabricmc.fabric.api.client.rendering.v1.level.LevelSubmitContext;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.renderer.SubmitNodeCollector;
@@ -17,7 +17,7 @@ public class LLWorldRender
 {
 	private static final int FULL_BRIGHT = 0xF000F0;
 
-	public static void collectSubmits(LevelRenderContext context)
+	public static void collectSubmits(LevelSubmitContext context)
 	{
 		var mode = LightLevel.getMode();
 		if (mode == LightLevel.Mode.OFF)

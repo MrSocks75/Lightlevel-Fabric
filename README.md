@@ -4,9 +4,9 @@ LightLevel adds an in-game overlay that displays the light level on every block 
 
 ## Requirements
 
-* Minecraft 26.3
+* Minecraft 26.4.1
 * [Fabric Loader](https://fabricmc.net/use/) 0.20.1 or newer
-* [Fabric API](https://modrinth.com/mod/fabric-api) 0.164.0 or newer
+* [Fabric API](https://modrinth.com/mod/fabric-api) 0.170.0 or newer
 * Java 25
 
 ## Controls
